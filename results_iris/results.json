@@ -1,0 +1,9 @@
+{
+  "dataset": "Iris",
+  "kfold_mean_acc": 0.9583,
+  "kfold_std_acc": 0.0264,
+  "kfold_mean_f1": 0.9582,
+  "test_accuracy": 0.8667,
+  "test_f1_macro": 0.8667,
+  "n_classes": 3
+}

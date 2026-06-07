@@ -1,0 +1,7 @@
+{
+  "dataset": "Breast Cancer",
+  "accuracy": 0.9884,
+  "f1_macro": 0.9875,
+  "auc_roc": 1.0,
+  "training_time_sec": 21.8
+}
